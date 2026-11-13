@@ -1,14 +1,9 @@
 {
-  "generated_utc": "2026-11-10 07:28 UTC",
+  "generated_utc": "2026-11-13 07:34 UTC",
   "indicator": "Recent CHIRPS rainfall compared with the 1991-2020 average for the same dekads. Rainfall-anomaly indicator only; not a flood forecast.",
-  "period_start": "2026-10-01",
-  "period_end": "2026-10-31",
+  "period_start": "2026-10-11",
+  "period_end": "2026-11-10",
   "dekads": [
-    {
-      "label": "1-10 Oct 2026",
-      "product": "preliminary",
-      "url": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/prelim/dekads/global/tifs/chirps-v3.0.2026.10.1.tif"
-    },
     {
       "label": "11-20 Oct 2026",
       "product": "preliminary",
@@ -18,6 +13,11 @@
       "label": "21-31 Oct 2026",
       "product": "preliminary",
       "url": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/prelim/dekads/global/tifs/chirps-v3.0.2026.10.3.tif"
+    },
+    {
+      "label": "1-10 Nov 2026",
+      "product": "preliminary",
+      "url": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/prelim/dekads/global/tifs/chirps-v3.0.2026.11.1.tif"
     }
   ],
   "baseline": "1991-2020",
@@ -48,163 +48,6 @@
   "states_with_data": 37,
   "states_total": 37,
   "trend": [
-    {
-      "label": "1-10 Jul 2026",
-      "start": "2026-07-01",
-      "product": "final",
-      "nigeria_mm": 73.2,
-      "nigeria_normal_mm": 84.0,
-      "by_state": {
-        "NG-CR": [
-          102.7,
-          117.2
-        ],
-        "NG-FC": [
-          80.6,
-          74.4
-        ],
-        "NG-OG": [
-          120.8,
-          85.0
-        ],
-        "NG-OY": [
-          70.5,
-          58.2
-        ],
-        "NG-SO": [
-          39.4,
-          48.0
-        ],
-        "NG-ZA": [
-          61.2,
-          56.0
-        ],
-        "NG-LA": [
-          152.5,
-          119.8
-        ],
-        "NG-AK": [
-          122.9,
-          147.3
-        ],
-        "NG-BY": [
-          105.3,
-          178.8
-        ],
-        "NG-ON": [
-          75.2,
-          102.5
-        ],
-        "NG-DE": [
-          115.9,
-          151.5
-        ],
-        "NG-RI": [
-          90.2,
-          142.5
-        ],
-        "NG-KW": [
-          60.9,
-          59.6
-        ],
-        "NG-KO": [
-          54.9,
-          66.4
-        ],
-        "NG-BE": [
-          78.7,
-          66.5
-        ],
-        "NG-BO": [
-          45.2,
-          48.4
-        ],
-        "NG-KT": [
-          53.2,
-          57.3
-        ],
-        "NG-PL": [
-          59.7,
-          67.0
-        ],
-        "NG-ED": [
-          69.1,
-          93.8
-        ],
-        "NG-JI": [
-          37.9,
-          48.2
-        ],
-        "NG-AN": [
-          61.0,
-          99.7
-        ],
-        "NG-KN": [
-          55.9,
-          74.7
-        ],
-        "NG-NA": [
-          54.6,
-          67.7
-        ],
-        "NG-KE": [
-          50.0,
-          52.2
-        ],
-        "NG-IM": [
-          92.4,
-          121.1
-        ],
-        "NG-GO": [
-          47.9,
-          58.3
-        ],
-        "NG-AD": [
-          65.2,
-          60.5
-        ],
-        "NG-YO": [
-          30.9,
-          43.5
-        ],
-        "NG-AB": [
-          85.4,
-          117.0
-        ],
-        "NG-EK": [
-          60.2,
-          85.5
-        ],
-        "NG-OS": [
-          86.0,
-          81.9
-        ],
-        "NG-BA": [
-          47.7,
-          64.7
-        ],
-        "NG-NI": [
-          68.3,
-          57.5
-        ],
-        "NG-KD": [
-          74.3,
-          77.4
-        ],
-        "NG-EN": [
-          68.8,
-          82.8
-        ],
-        "NG-TA": [
-          87.6,
-          83.6
-        ],
-        "NG-EB": [
-          76.9,
-          93.0
-        ]
-      }
-    },
     {
       "label": "11-20 Jul 2026",
       "start": "2026-07-11",
@@ -1929,6 +1772,163 @@
         "NG-EB": [
           63.8,
           84.9
+        ]
+      }
+    },
+    {
+      "label": "1-10 Nov 2026",
+      "start": "2026-11-01",
+      "product": "preliminary",
+      "nigeria_mm": 25.7,
+      "nigeria_normal_mm": 23.6,
+      "by_state": {
+        "NG-CR": [
+          53.0,
+          59.7
+        ],
+        "NG-FC": [
+          20.3,
+          8.2
+        ],
+        "NG-OG": [
+          29.4,
+          31.3
+        ],
+        "NG-OY": [
+          27.8,
+          18.6
+        ],
+        "NG-SO": [
+          0.2,
+          0.2
+        ],
+        "NG-ZA": [
+          0.8,
+          0.7
+        ],
+        "NG-LA": [
+          30.6,
+          42.9
+        ],
+        "NG-AK": [
+          77.4,
+          77.7
+        ],
+        "NG-BY": [
+          87.5,
+          87.6
+        ],
+        "NG-ON": [
+          28.1,
+          35.0
+        ],
+        "NG-DE": [
+          66.9,
+          61.5
+        ],
+        "NG-RI": [
+          62.7,
+          71.1
+        ],
+        "NG-KW": [
+          16.4,
+          10.7
+        ],
+        "NG-KO": [
+          18.3,
+          14.4
+        ],
+        "NG-BE": [
+          27.0,
+          18.7
+        ],
+        "NG-BO": [
+          0.8,
+          0.6
+        ],
+        "NG-KT": [
+          0.6,
+          0.2
+        ],
+        "NG-PL": [
+          12.1,
+          5.2
+        ],
+        "NG-ED": [
+          45.4,
+          35.5
+        ],
+        "NG-JI": [
+          0.1,
+          0.2
+        ],
+        "NG-AN": [
+          42.7,
+          38.3
+        ],
+        "NG-KN": [
+          0.3,
+          0.3
+        ],
+        "NG-NA": [
+          14.1,
+          8.5
+        ],
+        "NG-KE": [
+          1.6,
+          1.2
+        ],
+        "NG-IM": [
+          39.3,
+          43.7
+        ],
+        "NG-GO": [
+          4.6,
+          1.4
+        ],
+        "NG-AD": [
+          7.6,
+          5.0
+        ],
+        "NG-YO": [
+          0.0,
+          0.3
+        ],
+        "NG-AB": [
+          51.9,
+          54.8
+        ],
+        "NG-EK": [
+          33.3,
+          24.5
+        ],
+        "NG-OS": [
+          30.4,
+          31.7
+        ],
+        "NG-BA": [
+          2.0,
+          1.3
+        ],
+        "NG-NI": [
+          13.4,
+          4.4
+        ],
+        "NG-KD": [
+          5.4,
+          3.3
+        ],
+        "NG-EN": [
+          35.9,
+          25.2
+        ],
+        "NG-TA": [
+          27.1,
+          15.7
+        ],
+        "NG-EB": [
+          36.7,
+          34.6
         ]
       }
     }
