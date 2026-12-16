@@ -1,38 +1,38 @@
 shapeISO,state,recent_mm,normal_mm,anomaly_mm,percent_of_normal,baseline_years_drier,baseline_years,baseline_min_mm,baseline_max_mm,flag
-NG-GO,Gombe,4.6,1.7,2.9,266,27,30,0.0,12.0,normal
-NG-NI,Niger,13.4,5.2,8.3,261,28,30,0.3,17.1,normal
-NG-FC,Abuja Federal Capital Territory,20.3,9.1,11.2,223,25,30,0.0,45.9,normal
-NG-PL,Plateau,12.1,5.9,6.2,205,25,30,0.1,18.8,normal
-NG-KT,Katsina,0.7,0.3,0.3,202,23,30,0.0,1.6,normal
-NG-SO,Sokoto,0.4,0.2,0.2,194,25,30,0.0,1.2,normal
-NG-KE,Kebbi,2.2,1.4,0.9,164,25,30,0.1,6.0,normal
-NG-AD,Adamawa,8.0,5.4,2.6,149,25,30,0.0,25.1,normal
-NG-ZA,Zamfara,1.3,0.9,0.4,148,23,30,0.1,4.8,normal
-NG-KD,Kaduna,5.5,3.8,1.6,142,21,30,0.0,16.8,normal
-NG-TA,Taraba,27.1,19.6,7.6,139,19,30,0.5,48.4,normal
-NG-NA,Nasarawa,14.1,10.2,3.9,138,22,30,0.3,38.1,normal
-NG-BA,Bauchi,2.0,1.6,0.5,129,22,30,0.0,7.8,normal
-NG-OY,Oyo,32.4,25.6,6.7,126,22,30,0.6,84.0,normal
-NG-BO,Borno,0.8,0.6,0.2,125,25,30,0.0,6.0,normal
-NG-KW,Kwara,16.8,13.6,3.1,123,18,30,0.5,41.0,normal
-NG-BE,Benue,27.0,23.8,3.2,113,20,30,1.4,64.7,normal
-NG-EN,Enugu,36.1,34.8,1.3,104,18,30,1.9,90.7,normal
-NG-KO,Kogi,18.3,19.5,-1.2,94,18,30,0.8,49.1,normal
-NG-EK,Ekiti,36.4,38.9,-2.5,94,16,30,5.1,106.0,normal
-NG-ED,Edo,49.4,60.5,-11.1,82,14,30,13.9,131.0,normal
-NG-AN,Anambra,45.7,58.5,-12.9,78,14,30,10.3,138.8,normal
-NG-KN,Kano,0.3,0.4,-0.1,76,19,30,0.0,2.3,normal
-NG-EB,Ebonyi,36.7,49.0,-12.2,75,12,30,5.0,137.1,normal
-NG-DE,Delta,82.8,111.5,-28.7,74,8,30,26.1,194.8,normal
-NG-OS,Osun,36.0,50.9,-14.9,71,10,30,3.4,158.7,normal
-NG-BY,Bayelsa,133.7,189.1,-55.4,71,6,30,69.0,290.9,normal
-NG-OG,Ogun,37.0,52.6,-15.6,70,9,30,8.0,121.2,normal
-NG-AK,Akwa Ibom,102.3,152.4,-50.1,67,3,30,53.2,260.8,normal
-NG-RI,Rivers,96.0,145.7,-49.7,66,4,30,60.7,269.4,normal
-NG-CR,Cross River,67.2,103.1,-35.9,65,5,30,18.4,203.2,normal
-NG-JI,Jigawa,0.2,0.3,-0.1,59,17,30,0.0,1.5,normal
-NG-ON,Ondo,36.9,63.5,-26.6,58,7,30,8.8,161.9,normal
-NG-IM,Imo,39.9,70.7,-30.9,56,4,30,21.9,149.7,normal
-NG-AB,Abia,52.9,96.9,-43.9,55,3,30,21.1,192.5,normal
-NG-LA,Lagos,43.3,81.0,-37.7,53,4,30,18.1,149.4,normal
-NG-YO,Yobe,0.0,0.3,-0.3,12,11,30,0.0,2.0,normal
+NG-SO,Sokoto,0.3,0.0,0.2,681,30,30,0.0,0.2,normal
+NG-KE,Kebbi,0.9,0.2,0.6,399,27,30,0.0,1.5,normal
+NG-ZA,Zamfara,0.6,0.2,0.4,323,28,30,0.0,2.1,normal
+NG-AD,Adamawa,1.0,0.5,0.5,214,25,30,0.0,1.4,normal
+NG-JI,Jigawa,0.1,0.1,0.1,170,25,30,0.0,0.8,normal
+NG-PL,Plateau,1.4,1.0,0.4,142,23,30,0.0,5.2,normal
+NG-NI,Niger,1.3,1.1,0.2,117,23,30,0.0,8.6,normal
+NG-KT,Katsina,0.1,0.1,0.0,116,26,30,0.0,1.2,normal
+NG-KN,Kano,0.2,0.2,0.0,113,23,30,0.0,1.5,normal
+NG-NA,Nasarawa,2.6,2.4,0.2,111,21,30,0.0,12.0,normal
+NG-KD,Kaduna,0.8,0.7,0.1,111,21,30,0.0,5.8,normal
+NG-BO,Borno,0.1,0.1,0.0,107,22,30,0.0,0.3,normal
+NG-BA,Bauchi,0.4,0.4,0.0,101,24,30,0.0,3.3,normal
+NG-ON,Ondo,34.2,35.1,-0.9,98,14,30,1.6,97.4,normal
+NG-KO,Kogi,6.2,7.5,-1.4,82,17,30,0.1,31.4,normal
+NG-ED,Edo,25.7,31.3,-5.7,82,14,30,0.6,83.3,normal
+NG-BE,Benue,5.7,7.4,-1.7,77,18,30,0.0,29.0,normal
+NG-YO,Yobe,0.0,0.0,-0.0,72,23,30,0.0,0.5,normal
+NG-LA,Lagos,29.4,47.5,-18.1,62,7,30,7.7,111.0,normal
+NG-GO,Gombe,0.2,0.3,-0.1,61,20,30,0.0,2.6,normal
+NG-FC,Abuja Federal Capital Territory,0.8,1.5,-0.7,53,13,30,0.0,8.7,normal
+NG-OG,Ogun,13.5,28.2,-14.7,48,7,30,2.1,79.2,normal
+NG-EK,Ekiti,8.4,18.6,-10.3,45,10,30,0.0,67.7,normal
+NG-BY,Bayelsa,57.5,130.1,-72.6,44,3,30,31.3,261.2,normal
+NG-OY,Oyo,4.8,10.8,-6.0,44,11,30,0.1,46.3,normal
+NG-DE,Delta,25.6,63.6,-37.9,40,4,30,7.9,138.9,normal
+NG-RI,Rivers,37.5,93.3,-55.7,40,2,30,33.3,204.6,normal
+NG-TA,Taraba,1.9,4.8,-2.9,39,11,30,0.0,16.2,normal
+NG-CR,Cross River,19.0,53.1,-34.1,36,4,30,12.3,132.1,normal
+NG-AK,Akwa Ibom,32.3,91.4,-59.1,35,0,30,36.0,247.8,normal
+NG-KW,Kwara,1.6,4.7,-3.1,33,10,30,0.1,17.4,normal
+NG-OS,Osun,7.4,25.0,-17.6,29,5,30,0.0,96.9,normal
+NG-AN,Anambra,6.8,26.2,-19.4,26,8,30,0.3,88.9,normal
+NG-EN,Enugu,3.2,13.7,-10.5,23,8,30,0.0,59.8,normal
+NG-AB,Abia,8.0,51.5,-43.6,15,0,30,9.4,148.4,normal
+NG-EB,Ebonyi,2.4,19.2,-16.8,12,4,30,0.2,79.9,normal
+NG-IM,Imo,1.8,34.6,-32.8,5,0,30,1.9,100.9,normal
