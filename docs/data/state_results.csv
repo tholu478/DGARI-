@@ -1,7 +1,7 @@
 shapeISO,state,recent_mm,normal_mm,anomaly_mm,percent_of_normal,baseline_years_drier,baseline_years,baseline_min_mm,baseline_max_mm,flag
-NG-SO,Sokoto,0.3,0.0,0.2,680,30,30,0.0,0.2,normal
-NG-KE,Kebbi,0.9,0.2,0.6,399,27,30,0.0,1.5,normal
-NG-ZA,Zamfara,0.6,0.2,0.4,323,28,30,0.0,2.1,normal
+NG-SO,Sokoto,0.3,0.0,0.2,682,30,30,0.0,0.2,normal
+NG-KE,Kebbi,0.9,0.2,0.7,407,27,30,0.0,1.5,normal
+NG-ZA,Zamfara,0.6,0.2,0.4,324,28,30,0.0,2.1,normal
 NG-AD,Adamawa,1.0,0.5,0.5,214,25,30,0.0,1.4,normal
 NG-JI,Jigawa,0.1,0.1,0.1,170,25,30,0.0,0.8,normal
 NG-PL,Plateau,1.4,1.0,0.4,142,23,30,0.0,5.2,normal
@@ -10,29 +10,29 @@ NG-KT,Katsina,0.1,0.1,0.0,116,26,30,0.0,1.1,normal
 NG-KN,Kano,0.2,0.2,0.0,113,23,30,0.0,1.5,normal
 NG-NA,Nasarawa,2.6,2.4,0.2,111,21,30,0.0,12.0,normal
 NG-KD,Kaduna,0.8,0.7,0.1,111,21,30,0.0,5.8,normal
-NG-BO,Borno,0.1,0.1,0.0,107,22,30,0.0,0.3,normal
+NG-BO,Borno,0.1,0.1,0.0,106,22,30,0.0,0.3,normal
 NG-BA,Bauchi,0.4,0.4,0.0,101,24,30,0.0,3.3,normal
-NG-ON,Ondo,34.2,35.1,-0.9,98,14,30,1.6,97.4,normal
+NG-ON,Ondo,34.5,35.1,-0.6,98,14,30,1.6,97.4,normal
 NG-KO,Kogi,6.2,7.5,-1.4,82,17,30,0.1,31.4,normal
-NG-ED,Edo,25.7,31.3,-5.7,82,14,30,0.6,83.3,normal
+NG-ED,Edo,24.5,31.3,-6.8,78,13,30,0.6,83.3,normal
 NG-BE,Benue,5.7,7.4,-1.7,77,18,30,0.0,29.0,normal
+NG-LA,Lagos,35.3,47.5,-12.2,74,8,30,7.7,111.0,normal
 NG-YO,Yobe,0.0,0.0,-0.0,72,23,30,0.0,0.5,normal
-NG-LA,Lagos,29.4,47.5,-18.1,62,7,30,7.7,111.0,normal
+NG-OG,Ogun,18.6,28.2,-9.7,66,11,30,2.1,79.2,normal
+NG-OY,Oyo,6.6,10.8,-4.2,61,14,30,0.1,46.3,normal
 NG-GO,Gombe,0.2,0.3,-0.1,61,20,30,0.0,2.6,normal
 NG-FC,Abuja Federal Capital Territory,0.8,1.5,-0.7,53,13,30,0.0,8.7,normal
-NG-OG,Ogun,13.5,28.2,-14.7,48,7,30,2.1,79.2,normal
-NG-EK,Ekiti,8.4,18.6,-10.3,45,10,30,0.0,67.7,normal
-NG-BY,Bayelsa,57.5,130.1,-72.6,44,3,30,31.3,261.2,normal
-NG-OY,Oyo,4.8,10.8,-6.0,44,11,30,0.1,46.3,normal
-NG-DE,Delta,25.6,63.6,-37.9,40,4,30,7.9,138.9,normal
-NG-RI,Rivers,37.5,93.3,-55.7,40,2,30,33.3,204.6,normal
+NG-RI,Rivers,44.3,93.3,-48.9,48,3,30,33.3,204.6,normal
+NG-BY,Bayelsa,57.9,130.1,-72.2,44,3,30,31.3,261.2,normal
+NG-EK,Ekiti,7.8,18.6,-10.8,42,10,30,0.0,67.7,normal
 NG-TA,Taraba,1.9,4.8,-2.9,39,11,30,0.0,16.2,normal
-NG-CR,Cross River,19.0,53.1,-34.1,36,4,30,12.3,132.1,normal
-NG-AK,Akwa Ibom,32.3,91.4,-59.1,35,0,30,36.0,247.8,normal
-NG-KW,Kwara,1.6,4.7,-3.1,33,10,30,0.1,17.4,normal
-NG-OS,Osun,7.4,25.0,-17.6,29,5,30,0.0,96.9,normal
-NG-AN,Anambra,6.8,26.2,-19.4,26,8,30,0.3,88.9,normal
+NG-DE,Delta,24.8,63.6,-38.7,39,4,30,7.9,138.9,normal
+NG-OS,Osun,9.2,25.0,-15.8,37,8,30,0.0,96.9,normal
+NG-KW,Kwara,1.6,4.7,-3.1,34,10,30,0.1,17.4,normal
+NG-AK,Akwa Ibom,31.1,91.4,-60.3,34,0,30,36.0,247.8,normal
+NG-CR,Cross River,17.7,53.1,-35.4,33,4,30,12.3,132.1,normal
+NG-AN,Anambra,6.9,26.2,-19.3,26,8,30,0.3,88.9,normal
 NG-EN,Enugu,3.2,13.7,-10.5,23,8,30,0.0,59.8,normal
-NG-AB,Abia,8.0,51.5,-43.6,15,0,30,9.4,148.4,normal
+NG-AB,Abia,8.2,51.5,-43.3,16,0,30,9.4,148.4,normal
 NG-EB,Ebonyi,2.4,19.2,-16.8,12,4,30,0.2,79.9,normal
-NG-IM,Imo,1.8,34.6,-32.8,5,0,30,1.9,100.9,normal
+NG-IM,Imo,1.9,34.6,-32.7,5,0,30,1.9,100.9,normal
